@@ -1,3 +1,88 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>现场路线图册</title></head>
-<body><nav><a href="/">返回工作台</a></nav><main><h1>现场路线图册</h1><p>北岭步道 · 三段观察路线</p><button id="open">查看沿线剖面</button><section id="profile" aria-live="polite"></section></main><script type="module" src="./desk.js"></script></body></html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>现场路线图册</title>
+    <style>
+      :root {
+        --album-green: #175849;
+        --album-border: #cfdbd5;
+        --album-muted: #50665e;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: "PingFang SC", "Microsoft YaHei", "Inter", sans-serif;
+        background: #f2f5f0;
+        color: #192e27;
+      }
+      .album-topnav {
+        background: #173c32;
+        padding: 12px 24px;
+      }
+      .album-topnav a {
+        color: #d5e4db;
+        text-decoration: none;
+        font-size: 14px;
+      }
+      .album-topnav a:hover { color: #fff; text-decoration: underline; }
+      main.album-main {
+        max-width: 860px;
+        margin: 0 auto;
+        padding: 32px 20px 64px;
+      }
+      h1 { font-size: 30px; margin: 0 0 8px; letter-spacing: -0.02em; }
+      .album-sub { color: var(--album-muted); margin: 0 0 24px; font-size: 15px; }
+      #open {
+        min-height: 44px;
+        border: none;
+        border-radius: 10px;
+        background: var(--album-green);
+        color: #fff;
+        font-size: 15px;
+        font-weight: 700;
+        padding: 10px 22px;
+        cursor: pointer;
+        box-shadow: 0 2px 8px rgb(23 88 73 / 25%);
+      }
+      #open:disabled { opacity: 0.6; cursor: wait; }
+      #profile { margin-top: 22px; }
+      #profile ol {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        display: grid;
+        gap: 10px;
+      }
+      #profile li {
+        background: #fff;
+        border: 1px solid var(--album-border);
+        border-left: 4px solid #708c70;
+        border-radius: 10px;
+        padding: 14px 18px;
+        font-size: 15px;
+      }
+      #profile-timing {
+        margin: 14px 0 0;
+        font-size: 13px;
+        color: var(--album-muted);
+        font-family: "IBM Plex Mono", ui-monospace, monospace;
+        min-height: 20px;
+      }
+      #profile-timing[data-cache='hit'] { color: #15803d; font-weight: 700; }
+      #profile-timing[data-cache='network'] { color: #b45309; font-weight: 700; }
+    </style>
+  </head>
+  <body>
+    <nav class="album-topnav"><a href="/">返回工作台</a></nav>
+    <main class="album-main" data-testid="album-page">
+      <h1>现场路线图册</h1>
+      <p class="album-sub">北岭步道 · 三段观察路线</p>
+      <button id="open" data-testid="open-profile" type="button">查看沿线剖面</button>
+      <section id="profile" aria-live="polite"></section>
+      <p id="profile-timing" data-testid="profile-timing" aria-live="polite"></p>
+    </main>
+    <script type="module" src="./desk.js"></script>
+  </body>
+</html>

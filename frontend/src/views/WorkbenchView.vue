@@ -24,6 +24,8 @@
       </div>
     </header>
 
+    <AlbumChecklistPanel v-if="meta.key === 'prefetch'" />
+
     <div class="stat-row">
       <article v-for="item in stats" :key="item.label" class="stat-card">
         <span class="stat-label">{{ item.label }}</span>
@@ -130,7 +132,7 @@
 </template>
 
 <script setup lang="ts">
-import { computed, onMounted, ref } from 'vue'
+import { computed, onMounted, onUnmounted, ref } from 'vue'
 
 import {
   createEntry,
@@ -146,6 +148,7 @@ import {
   resetModule as resetModuleService,
 } from '@/api/local-service'
 import type { EntryRow } from '@/data/types'
+import AlbumChecklistPanel from '@/album/AlbumChecklistPanel.vue'
 
 const props = defineProps<{ moduleKey: string }>()
 const meta = moduleMeta(props.moduleKey)
@@ -319,7 +322,19 @@ async function reload() {
   }
 }
 
-onMounted(reload)
+function handleLedgerUpdated() {
+  // 图册复测清单 / 报告由预取协调器写入台账后，刷新预加载项表格。
+  if (props.moduleKey === 'prefetch') void reload()
+}
+
+onMounted(() => {
+  void reload()
+  window.addEventListener('album-retest-ledger-updated', handleLedgerUpdated)
+})
+
+onUnmounted(() => {
+  window.removeEventListener('album-retest-ledger-updated', handleLedgerUpdated)
+})
 </script>
 
 <style scoped>

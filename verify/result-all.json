@@ -1,0 +1,2605 @@
+{
+  "startedAt": "2026-12-09T09:27:24.286Z",
+  "base": "http://127.0.0.1:5173",
+  "latencyMs": 320,
+  "scenarios": {
+    "A": {
+      "elapsedMs": 13008,
+      "entryReadyMs": 63,
+      "urlAfterClick": "/profile",
+      "urlAfterLate": "/profile",
+      "run": {
+        "verdict": "success",
+        "phase": "settled",
+        "message": "图册资源已在工作台空闲时预取并写入缓存（3/3 复核命中）",
+        "resources": [
+          {
+            "key": "album-page",
+            "path": "/desk.html",
+            "url": "http://127.0.0.1:5173/desk.html",
+            "label": "图册页面文档",
+            "role": "album-page",
+            "strategy": "prefetch",
+            "trigger": "idle",
+            "state": "done",
+            "startedAt": 1796808447854,
+            "endedAt": 1796808448189,
+            "durationMs": 330,
+            "resourceTimingMs": 329,
+            "transferSize": 3122,
+            "encodedBodySize": 2822,
+            "decodedBodySize": 2822,
+            "httpStatus": 200,
+            "cached": true,
+            "cacheName": "perf-desk-album-v1",
+            "cacheCheckedAt": 1796808448189,
+            "zeroTransfer": false,
+            "attempts": 1,
+            "error": null
+          },
+          {
+            "key": "entry-script",
+            "path": "/desk.js",
+            "url": "http://127.0.0.1:5173/desk.js",
+            "label": "图册入口脚本",
+            "role": "entry-script",
+            "strategy": "prefetch",
+            "trigger": "idle",
+            "state": "done",
+            "startedAt": 1796808447856,
+            "endedAt": 1796808448191,
+            "durationMs": 330,
+            "resourceTimingMs": 327,
+            "transferSize": 50758,
+            "encodedBodySize": 50458,
+            "decodedBodySize": 50458,
+            "httpStatus": 200,
+            "cached": true,
+            "cacheName": "perf-desk-album-v1",
+            "cacheCheckedAt": 1796808448191,
+            "zeroTransfer": false,
+            "attempts": 1,
+            "error": null
+          },
+          {
+            "key": "profile-script",
+            "path": "/profile.js",
+            "url": "http://127.0.0.1:5173/profile.js",
+            "label": "沿线剖面脚本",
+            "role": "profile-script",
+            "strategy": "prefetch",
+            "trigger": "idle",
+            "state": "done",
+            "startedAt": 1796808447857,
+            "endedAt": 1796808448190,
+            "durationMs": 330,
+            "resourceTimingMs": 327,
+            "transferSize": 2629,
+            "encodedBodySize": 2329,
+            "decodedBodySize": 2329,
+            "httpStatus": 200,
+            "cached": true,
+            "cacheName": "perf-desk-album-v1",
+            "cacheCheckedAt": 1796808448190,
+            "zeroTransfer": false,
+            "attempts": 1,
+            "error": null
+          }
+        ]
+      },
+      "prefetchRequests": [
+        {
+          "path": "/desk.html",
+          "at": 3428
+        },
+        {
+          "path": "/desk.js",
+          "at": 3428
+        },
+        {
+          "path": "/profile.js",
+          "at": 3428
+        }
+      ],
+      "album": {
+        "expandMs": 148,
+        "renderedRows": [
+          "北坡：116 至 238 米",
+          "山脊：238 至 351 米",
+          "东谷：351 至 127 米"
+        ],
+        "timingLine": "沿线剖面展开耗时 43 ms｜剖面模块 42 ms｜缓存命中（零传输）｜预取报告结论：可计成功",
+        "albumNavMs": 1093,
+        "cachePaths": [
+          "/desk.html",
+          "/desk.js",
+          "/profile.js"
+        ],
+        "albumTimings": [
+          {
+            "path": "/desk.js",
+            "duration": 5,
+            "transferSize": 0,
+            "encoded": 50458
+          },
+          {
+            "path": "/profile.js",
+            "duration": 41,
+            "transferSize": 0,
+            "encoded": 2329
+          }
+        ],
+        "swControllerOnAlbum": true,
+        "albumApi": {
+          "visitId": "album-visit-1796808450454-1jzq",
+          "at": "2026-12-09T09:27:30.454Z",
+          "expandMs": 43,
+          "importMs": 42,
+          "renderMs": 0,
+          "clickAtEpoch": 1796808450454,
+          "resources": [
+            {
+              "path": "/desk.js",
+              "durationMs": 5,
+              "transferSize": 0,
+              "encodedBodySize": 50458,
+              "initiatorType": "script"
+            },
+            {
+              "path": "/profile.js",
+              "durationMs": 41,
+              "transferSize": 0,
+              "encodedBodySize": 2329,
+              "initiatorType": "script"
+            }
+          ],
+          "cachePaths": [
+            "/desk.html",
+            "/desk.js",
+            "/profile.js"
+          ],
+          "profileCachePresent": true,
+          "profileZeroTransfer": true,
+          "mode": "normal"
+        }
+      },
+      "checklist": [
+        {
+          "key": "album-page",
+          "path": "/desk.html",
+          "state": "done",
+          "verdict": "pass",
+          "duration": "330 ms",
+          "transfer": "3122 B",
+          "cache": "已写入 perf-desk-album-v1",
+          "conclusion": "通过：传输与缓存均核对一致"
+        },
+        {
+          "key": "entry-script",
+          "path": "/desk.js",
+          "state": "done",
+          "verdict": "pass",
+          "duration": "330 ms",
+          "transfer": "50758 B",
+          "cache": "已写入 perf-desk-album-v1",
+          "conclusion": "通过：传输与缓存均核对一致"
+        },
+        {
+          "key": "profile-script",
+          "path": "/profile.js",
+          "state": "done",
+          "verdict": "pass",
+          "duration": "330 ms",
+          "transfer": "2629 B",
+          "cache": "已写入 perf-desk-album-v1",
+          "conclusion": "通过：传输与缓存均核对一致"
+        }
+      ],
+      "summary": "复测通过 · 预取可计成功图册资源已在工作台空闲时预取并写入缓存（3/3 复核命中）",
+      "consumptionDom": " 报告预取能否算作成功：可以（预取真实成功且本次命中缓存）",
+      "tableHasCodes": {
+        "found": true,
+        "p2001": true,
+        "p2002": true,
+        "p2003": true,
+        "paths": [
+          true,
+          true,
+          true
+        ]
+      },
+      "reportDom": "图册沿线剖面预取复测报告1.3.02026-12-09REPO-2001system1.3.0图册沿线剖面复测｜预取成功：3/3 个图册面板资源真实完成传输并写入缓存复核（/desk.html 330ms/3122B；/desk.js 330ms/50758B；/profile.js 330ms/2629B）；图册点击剖面实测展开 43ms，剖面脚本零传输缓存命中，缓存保有=是。消费核对：预取运行 album-run-1796808447853-szr3d6 已把剖面脚本写入缓存，图册点击时零传输展开 43ms；报告记录的预取能否算作成功：可以已确认发布报告提交确认撤回记录",
+      "network": {
+        "requests": [
+          {
+            "method": "GET",
+            "path": "/",
+            "type": "document",
+            "at": 1796808444437
+          },
+          {
+            "method": "GET",
+            "path": "/@vite/client",
+            "type": "script",
+            "at": 1796808444773
+          },
+          {
+            "method": "GET",
+            "path": "/src/main.ts?t=1796808123165",
+            "type": "script",
+            "at": 1796808444773
+          },
+          {
+            "method": "GET",
+            "path": "/node_modules/.vite/deps/vue.js?v=2484962d",
+            "type": "script",
+            "at": 1796808445096
+          },
+          {
+            "method": "GET",
+            "path": "/src/App.vue?t=1796808123165",
+            "type": "script",
+            "at": 1796808445096
+          },
+          {
+            "method": "GET",
+            "path": "/src/router/index.ts?t=1796808123165",
+            "type": "script",
+            "at": 1796808445096
+          },
+          {
+            "method": "GET",
+            "path": "/src/styles/global.css",
+            "type": "script",
+            "at": 1796808445097
+          },
+          {
+            "method": "GET",
+            "path": "/node_modules/vite/dist/client/env.mjs",
+            "type": "script",
+            "at": 1796808445097
+          },
+          {
+            "method": "GET",
+            "path": "/node_modules/.vite/deps/vue-router.js?v=1838c286",
+            "type": "script",
+            "at": 1796808445428
+          },
+          {
+            "method": "GET",
+            "path": "/src/views/Overview.vue",
+            "type": "script",
+            "at": 1796808445428
+          },
+          {
+            "method": "GET",
+            "path": "/src/views/WorkbenchView.vue?t=1796808123165",
+            "type": "script",
+            "at": 1796808445428
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/AlbumStatusBar.vue?t=1796808123165",
+            "type": "script",
+            "at": 1796808445430
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/prefetch-coordinator.ts?t=1796808123165",
+            "type": "script",
+            "at": 1796808445430
+          },
+          {
+            "method": "GET",
+            "path": "/src/App.vue?vue&type=style&index=0&scoped=7a7a37b1&lang.css",
+            "type": "script",
+            "at": 1796808445430
+          },
+          {
+            "method": "GET",
+            "path": "/@id/__x00__plugin-vue:export-helper",
+            "type": "script",
+            "at": 1796808445430
+          },
+          {
+            "method": "GET",
+            "path": "/node_modules/.vite/deps/chunk-G2AWSISE.js?v=56f46463",
+            "type": "script",
+            "at": 1796808445433
+          },
+          {
+            "method": "GET",
+            "path": "/src/api/local-service.ts",
+            "type": "script",
+            "at": 1796808445753
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/AlbumChecklistPanel.vue?t=1796808123165",
+            "type": "script",
+            "at": 1796808445762
+          },
+          {
+            "method": "GET",
+            "path": "/src/views/WorkbenchView.vue?vue&type=style&index=0&scoped=28f2e82b&lang.css",
+            "type": "script",
+            "at": 1796808445763
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/contract.ts",
+            "type": "script",
+            "at": 1796808445763
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/retest-ledger.ts?t=1796806853199",
+            "type": "script",
+            "at": 1796808445763
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/album-actions.ts?t=1796808123165",
+            "type": "script",
+            "at": 1796808445763
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/AlbumStatusBar.vue?vue&type=style&index=0&scoped=bcdd9482&lang.css",
+            "type": "script",
+            "at": 1796808445763
+          },
+          {
+            "method": "GET",
+            "path": "/src/data/modules.ts",
+            "type": "script",
+            "at": 1796808446082
+          },
+          {
+            "method": "GET",
+            "path": "/src/data/local-store.ts",
+            "type": "script",
+            "at": 1796808446082
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/index.ts",
+            "type": "script",
+            "at": 1796808446082
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/AlbumChecklistPanel.vue?vue&type=style&index=0&scoped=f9cce131&lang.css",
+            "type": "script",
+            "at": 1796808446088
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/profile.ts",
+            "type": "script",
+            "at": 1796808446418
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/bundle.ts",
+            "type": "script",
+            "at": 1796808446419
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/chunk.ts",
+            "type": "script",
+            "at": 1796808446419
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/waterfall.ts",
+            "type": "script",
+            "at": 1796808446419
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/scriptcost.ts",
+            "type": "script",
+            "at": 1796808446419
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/layout.ts",
+            "type": "script",
+            "at": 1796808446419
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/paint.ts",
+            "type": "script",
+            "at": 1796808446419
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/cache.ts",
+            "type": "script",
+            "at": 1796808446419
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/prefetch.ts",
+            "type": "script",
+            "at": 1796808446419
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/font.ts",
+            "type": "script",
+            "at": 1796808446419
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/image.ts",
+            "type": "script",
+            "at": 1796808446419
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/thirdparty.ts",
+            "type": "script",
+            "at": 1796808446419
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/dom.ts",
+            "type": "script",
+            "at": 1796808446419
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/lazy.ts",
+            "type": "script",
+            "at": 1796808446419
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/tree.ts",
+            "type": "script",
+            "at": 1796808446419
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/report.ts",
+            "type": "script",
+            "at": 1796808446419
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/baseline.ts",
+            "type": "script",
+            "at": 1796808446420
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/compare.ts",
+            "type": "script",
+            "at": 1796808446420
+          },
+          {
+            "method": "GET",
+            "path": "/src/data/seed.ts",
+            "type": "script",
+            "at": 1796808446420
+          },
+          {
+            "method": "GET",
+            "path": "/desk.html",
+            "type": "fetch",
+            "at": 1796808447862
+          },
+          {
+            "method": "GET",
+            "path": "/desk.js",
+            "type": "fetch",
+            "at": 1796808447862
+          },
+          {
+            "method": "GET",
+            "path": "/profile.js",
+            "type": "fetch",
+            "at": 1796808447862
+          },
+          {
+            "method": "GET",
+            "path": "/desk.html",
+            "type": "document",
+            "at": 1796808449226
+          },
+          {
+            "method": "GET",
+            "path": "/@vite/client",
+            "type": "script",
+            "at": 1796808449234
+          },
+          {
+            "method": "GET",
+            "path": "/desk.js",
+            "type": "script",
+            "at": 1796808449234
+          },
+          {
+            "method": "GET",
+            "path": "/node_modules/vite/dist/client/env.mjs",
+            "type": "script",
+            "at": 1796808449559
+          },
+          {
+            "method": "GET",
+            "path": "/profile.js",
+            "type": "script",
+            "at": 1796808450356
+          },
+          {
+            "method": "GET",
+            "path": "/prefetch",
+            "type": "document",
+            "at": 1796808450505
+          },
+          {
+            "method": "GET",
+            "path": "/@vite/client",
+            "type": "script",
+            "at": 1796808450838
+          },
+          {
+            "method": "GET",
+            "path": "/src/main.ts?t=1796808123165",
+            "type": "script",
+            "at": 1796808450838
+          },
+          {
+            "method": "GET",
+            "path": "/node_modules/.vite/deps/vue.js?v=2484962d",
+            "type": "script",
+            "at": 1796808451160
+          },
+          {
+            "method": "GET",
+            "path": "/src/App.vue?t=1796808123165",
+            "type": "script",
+            "at": 1796808451160
+          },
+          {
+            "method": "GET",
+            "path": "/src/router/index.ts?t=1796808123165",
+            "type": "script",
+            "at": 1796808451160
+          },
+          {
+            "method": "GET",
+            "path": "/src/styles/global.css",
+            "type": "script",
+            "at": 1796808451160
+          },
+          {
+            "method": "GET",
+            "path": "/node_modules/vite/dist/client/env.mjs",
+            "type": "script",
+            "at": 1796808451162
+          },
+          {
+            "method": "GET",
+            "path": "/node_modules/.vite/deps/chunk-G2AWSISE.js?v=56f46463",
+            "type": "script",
+            "at": 1796808451164
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/AlbumStatusBar.vue?t=1796808123165",
+            "type": "script",
+            "at": 1796808451497
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/prefetch-coordinator.ts?t=1796808123165",
+            "type": "script",
+            "at": 1796808451497
+          },
+          {
+            "method": "GET",
+            "path": "/src/App.vue?vue&type=style&index=0&scoped=7a7a37b1&lang.css",
+            "type": "script",
+            "at": 1796808451497
+          },
+          {
+            "method": "GET",
+            "path": "/@id/__x00__plugin-vue:export-helper",
+            "type": "script",
+            "at": 1796808451497
+          },
+          {
+            "method": "GET",
+            "path": "/node_modules/.vite/deps/vue-router.js?v=1838c286",
+            "type": "script",
+            "at": 1796808451497
+          },
+          {
+            "method": "GET",
+            "path": "/src/views/Overview.vue",
+            "type": "script",
+            "at": 1796808451497
+          },
+          {
+            "method": "GET",
+            "path": "/src/views/WorkbenchView.vue?t=1796808123165",
+            "type": "script",
+            "at": 1796808451497
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/album-actions.ts?t=1796808123165",
+            "type": "script",
+            "at": 1796808451829
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/AlbumStatusBar.vue?vue&type=style&index=0&scoped=bcdd9482&lang.css",
+            "type": "script",
+            "at": 1796808451829
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/contract.ts",
+            "type": "script",
+            "at": 1796808451829
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/retest-ledger.ts?t=1796806853199",
+            "type": "script",
+            "at": 1796808451829
+          },
+          {
+            "method": "GET",
+            "path": "/src/api/local-service.ts",
+            "type": "script",
+            "at": 1796808451830
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/AlbumChecklistPanel.vue?t=1796808123165",
+            "type": "script",
+            "at": 1796808451830
+          },
+          {
+            "method": "GET",
+            "path": "/src/views/WorkbenchView.vue?vue&type=style&index=0&scoped=28f2e82b&lang.css",
+            "type": "script",
+            "at": 1796808451830
+          },
+          {
+            "method": "GET",
+            "path": "/src/data/local-store.ts",
+            "type": "script",
+            "at": 1796808452158
+          },
+          {
+            "method": "GET",
+            "path": "/src/data/modules.ts",
+            "type": "script",
+            "at": 1796808452163
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/index.ts",
+            "type": "script",
+            "at": 1796808452163
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/AlbumChecklistPanel.vue?vue&type=style&index=0&scoped=f9cce131&lang.css",
+            "type": "script",
+            "at": 1796808452164
+          },
+          {
+            "method": "GET",
+            "path": "/src/data/seed.ts",
+            "type": "script",
+            "at": 1796808452485
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/profile.ts",
+            "type": "script",
+            "at": 1796808452499
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/bundle.ts",
+            "type": "script",
+            "at": 1796808452499
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/chunk.ts",
+            "type": "script",
+            "at": 1796808452499
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/waterfall.ts",
+            "type": "script",
+            "at": 1796808452499
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/scriptcost.ts",
+            "type": "script",
+            "at": 1796808452499
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/layout.ts",
+            "type": "script",
+            "at": 1796808452499
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/paint.ts",
+            "type": "script",
+            "at": 1796808452500
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/cache.ts",
+            "type": "script",
+            "at": 1796808452500
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/prefetch.ts",
+            "type": "script",
+            "at": 1796808452500
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/font.ts",
+            "type": "script",
+            "at": 1796808452500
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/image.ts",
+            "type": "script",
+            "at": 1796808452500
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/thirdparty.ts",
+            "type": "script",
+            "at": 1796808452500
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/dom.ts",
+            "type": "script",
+            "at": 1796808452500
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/lazy.ts",
+            "type": "script",
+            "at": 1796808452500
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/tree.ts",
+            "type": "script",
+            "at": 1796808452500
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/report.ts",
+            "type": "script",
+            "at": 1796808452500
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/baseline.ts",
+            "type": "script",
+            "at": 1796808452500
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/compare.ts",
+            "type": "script",
+            "at": 1796808452500
+          },
+          {
+            "method": "GET",
+            "path": "/report",
+            "type": "document",
+            "at": 1796808454010
+          },
+          {
+            "method": "GET",
+            "path": "/@vite/client",
+            "type": "script",
+            "at": 1796808454360
+          },
+          {
+            "method": "GET",
+            "path": "/src/main.ts?t=1796808123165",
+            "type": "script",
+            "at": 1796808454360
+          },
+          {
+            "method": "GET",
+            "path": "/node_modules/.vite/deps/vue.js?v=2484962d",
+            "type": "script",
+            "at": 1796808454686
+          },
+          {
+            "method": "GET",
+            "path": "/src/App.vue?t=1796808123165",
+            "type": "script",
+            "at": 1796808454687
+          },
+          {
+            "method": "GET",
+            "path": "/src/router/index.ts?t=1796808123165",
+            "type": "script",
+            "at": 1796808454687
+          },
+          {
+            "method": "GET",
+            "path": "/src/styles/global.css",
+            "type": "script",
+            "at": 1796808454689
+          },
+          {
+            "method": "GET",
+            "path": "/node_modules/vite/dist/client/env.mjs",
+            "type": "script",
+            "at": 1796808454689
+          },
+          {
+            "method": "GET",
+            "path": "/node_modules/.vite/deps/chunk-G2AWSISE.js?v=56f46463",
+            "type": "script",
+            "at": 1796808454690
+          },
+          {
+            "method": "GET",
+            "path": "/node_modules/.vite/deps/vue-router.js?v=1838c286",
+            "type": "script",
+            "at": 1796808455021
+          },
+          {
+            "method": "GET",
+            "path": "/src/views/Overview.vue",
+            "type": "script",
+            "at": 1796808455021
+          },
+          {
+            "method": "GET",
+            "path": "/src/views/WorkbenchView.vue?t=1796808123165",
+            "type": "script",
+            "at": 1796808455022
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/AlbumStatusBar.vue?t=1796808123165",
+            "type": "script",
+            "at": 1796808455022
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/prefetch-coordinator.ts?t=1796808123165",
+            "type": "script",
+            "at": 1796808455022
+          },
+          {
+            "method": "GET",
+            "path": "/src/App.vue?vue&type=style&index=0&scoped=7a7a37b1&lang.css",
+            "type": "script",
+            "at": 1796808455022
+          },
+          {
+            "method": "GET",
+            "path": "/@id/__x00__plugin-vue:export-helper",
+            "type": "script",
+            "at": 1796808455022
+          },
+          {
+            "method": "GET",
+            "path": "/src/api/local-service.ts",
+            "type": "script",
+            "at": 1796808455347
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/AlbumChecklistPanel.vue?t=1796808123165",
+            "type": "script",
+            "at": 1796808455347
+          },
+          {
+            "method": "GET",
+            "path": "/src/views/WorkbenchView.vue?vue&type=style&index=0&scoped=28f2e82b&lang.css",
+            "type": "script",
+            "at": 1796808455347
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/album-actions.ts?t=1796808123165",
+            "type": "script",
+            "at": 1796808455359
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/AlbumStatusBar.vue?vue&type=style&index=0&scoped=bcdd9482&lang.css",
+            "type": "script",
+            "at": 1796808455359
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/contract.ts",
+            "type": "script",
+            "at": 1796808455359
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/retest-ledger.ts?t=1796806853199",
+            "type": "script",
+            "at": 1796808455359
+          },
+          {
+            "method": "GET",
+            "path": "/src/data/modules.ts",
+            "type": "script",
+            "at": 1796808455684
+          },
+          {
+            "method": "GET",
+            "path": "/src/data/local-store.ts",
+            "type": "script",
+            "at": 1796808455684
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/index.ts",
+            "type": "script",
+            "at": 1796808455684
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/AlbumChecklistPanel.vue?vue&type=style&index=0&scoped=f9cce131&lang.css",
+            "type": "script",
+            "at": 1796808455693
+          },
+          {
+            "method": "GET",
+            "path": "/src/data/seed.ts",
+            "type": "script",
+            "at": 1796808456020
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/profile.ts",
+            "type": "script",
+            "at": 1796808456021
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/bundle.ts",
+            "type": "script",
+            "at": 1796808456021
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/chunk.ts",
+            "type": "script",
+            "at": 1796808456021
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/waterfall.ts",
+            "type": "script",
+            "at": 1796808456021
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/scriptcost.ts",
+            "type": "script",
+            "at": 1796808456021
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/layout.ts",
+            "type": "script",
+            "at": 1796808456021
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/paint.ts",
+            "type": "script",
+            "at": 1796808456021
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/cache.ts",
+            "type": "script",
+            "at": 1796808456021
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/prefetch.ts",
+            "type": "script",
+            "at": 1796808456021
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/font.ts",
+            "type": "script",
+            "at": 1796808456021
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/image.ts",
+            "type": "script",
+            "at": 1796808456021
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/thirdparty.ts",
+            "type": "script",
+            "at": 1796808456021
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/dom.ts",
+            "type": "script",
+            "at": 1796808456021
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/lazy.ts",
+            "type": "script",
+            "at": 1796808456021
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/tree.ts",
+            "type": "script",
+            "at": 1796808456021
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/report.ts",
+            "type": "script",
+            "at": 1796808456021
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/baseline.ts",
+            "type": "script",
+            "at": 1796808456021
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/compare.ts",
+            "type": "script",
+            "at": 1796808456021
+          }
+        ],
+        "responses": [
+          {
+            "path": "/",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808444762
+          },
+          {
+            "path": "/src/main.ts?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808445096
+          },
+          {
+            "path": "/@vite/client",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808445097
+          },
+          {
+            "path": "/src/router/index.ts?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808445427
+          },
+          {
+            "path": "/src/App.vue?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808445430
+          },
+          {
+            "path": "/src/styles/global.css",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808445430
+          },
+          {
+            "path": "/node_modules/vite/dist/client/env.mjs",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808445431
+          },
+          {
+            "path": "/node_modules/.vite/deps/vue.js?v=2484962d",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808445431
+          },
+          {
+            "path": "/src/views/Overview.vue",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808445753
+          },
+          {
+            "path": "/node_modules/.vite/deps/vue-router.js?v=1838c286",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808445762
+          },
+          {
+            "path": "/src/views/WorkbenchView.vue?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808445762
+          },
+          {
+            "path": "/src/App.vue?vue&type=style&index=0&scoped=7a7a37b1&lang.css",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808445762
+          },
+          {
+            "path": "/src/album/prefetch-coordinator.ts?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808445762
+          },
+          {
+            "path": "/src/album/AlbumStatusBar.vue?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808445762
+          },
+          {
+            "path": "/@id/__x00__plugin-vue:export-helper",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808446079
+          },
+          {
+            "path": "/src/api/local-service.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808446079
+          },
+          {
+            "path": "/src/views/WorkbenchView.vue?vue&type=style&index=0&scoped=28f2e82b&lang.css",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808446087
+          },
+          {
+            "path": "/src/album/contract.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808446087
+          },
+          {
+            "path": "/src/album/AlbumChecklistPanel.vue?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808446087
+          },
+          {
+            "path": "/node_modules/.vite/deps/chunk-G2AWSISE.js?v=56f46463",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808446088
+          },
+          {
+            "path": "/src/album/AlbumStatusBar.vue?vue&type=style&index=0&scoped=bcdd9482&lang.css",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808446408
+          },
+          {
+            "path": "/src/album/retest-ledger.ts?t=1796806853199",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808446409
+          },
+          {
+            "path": "/src/album/album-actions.ts?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808446409
+          },
+          {
+            "path": "/src/domain/index.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808446412
+          },
+          {
+            "path": "/src/data/modules.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808446413
+          },
+          {
+            "path": "/src/data/local-store.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808446413
+          },
+          {
+            "path": "/src/album/AlbumChecklistPanel.vue?vue&type=style&index=0&scoped=f9cce131&lang.css",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808446730
+          },
+          {
+            "path": "/src/domain/profile.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808446750
+          },
+          {
+            "path": "/src/domain/scriptcost.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808446750
+          },
+          {
+            "path": "/src/domain/waterfall.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808446750
+          },
+          {
+            "path": "/src/domain/bundle.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808446750
+          },
+          {
+            "path": "/src/domain/chunk.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808446750
+          },
+          {
+            "path": "/src/domain/layout.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808447055
+          },
+          {
+            "path": "/src/domain/cache.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808447073
+          },
+          {
+            "path": "/src/domain/prefetch.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808447074
+          },
+          {
+            "path": "/src/domain/image.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808447076
+          },
+          {
+            "path": "/src/domain/font.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808447076
+          },
+          {
+            "path": "/src/domain/paint.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808447076
+          },
+          {
+            "path": "/src/domain/thirdparty.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808447384
+          },
+          {
+            "path": "/src/domain/lazy.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808447400
+          },
+          {
+            "path": "/src/domain/tree.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808447402
+          },
+          {
+            "path": "/src/domain/baseline.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808447402
+          },
+          {
+            "path": "/src/domain/report.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808447402
+          },
+          {
+            "path": "/src/domain/dom.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808447403
+          },
+          {
+            "path": "/src/domain/compare.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808447707
+          },
+          {
+            "path": "/src/data/seed.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808447725
+          },
+          {
+            "path": "/desk.html",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808448182
+          },
+          {
+            "path": "/desk.js",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808448182
+          },
+          {
+            "path": "/profile.js",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808448184
+          },
+          {
+            "path": "/desk.html",
+            "status": 200,
+            "fromSW": true,
+            "at": 1796808449228
+          },
+          {
+            "path": "/desk.js",
+            "status": 200,
+            "fromSW": true,
+            "at": 1796808449236
+          },
+          {
+            "path": "/@vite/client",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808449559
+          },
+          {
+            "path": "/node_modules/vite/dist/client/env.mjs",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808449936
+          },
+          {
+            "path": "/profile.js",
+            "status": 200,
+            "fromSW": true,
+            "at": 1796808450409
+          },
+          {
+            "path": "/prefetch",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808450829
+          },
+          {
+            "path": "/src/main.ts?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808451160
+          },
+          {
+            "path": "/@vite/client",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808451162
+          },
+          {
+            "path": "/node_modules/.vite/deps/vue.js?v=2484962d",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808451164
+          },
+          {
+            "path": "/node_modules/.vite/deps/chunk-G2AWSISE.js?v=56f46463",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808451178
+          },
+          {
+            "path": "/src/styles/global.css",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808451495
+          },
+          {
+            "path": "/src/App.vue?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808451495
+          },
+          {
+            "path": "/src/router/index.ts?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808451497
+          },
+          {
+            "path": "/node_modules/vite/dist/client/env.mjs",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808451498
+          },
+          {
+            "path": "/node_modules/.vite/deps/vue-router.js?v=1838c286",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808451503
+          },
+          {
+            "path": "/@id/__x00__plugin-vue:export-helper",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808451826
+          },
+          {
+            "path": "/src/album/AlbumStatusBar.vue?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808451828
+          },
+          {
+            "path": "/src/App.vue?vue&type=style&index=0&scoped=7a7a37b1&lang.css",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808451829
+          },
+          {
+            "path": "/src/album/prefetch-coordinator.ts?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808451829
+          },
+          {
+            "path": "/src/views/WorkbenchView.vue?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808451830
+          },
+          {
+            "path": "/src/views/Overview.vue",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808451831
+          },
+          {
+            "path": "/src/album/contract.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808452158
+          },
+          {
+            "path": "/src/album/AlbumStatusBar.vue?vue&type=style&index=0&scoped=bcdd9482&lang.css",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808452158
+          },
+          {
+            "path": "/src/album/album-actions.ts?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808452158
+          },
+          {
+            "path": "/src/album/retest-ledger.ts?t=1796806853199",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808452158
+          },
+          {
+            "path": "/src/api/local-service.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808452163
+          },
+          {
+            "path": "/src/album/AlbumChecklistPanel.vue?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808452163
+          },
+          {
+            "path": "/src/views/WorkbenchView.vue?vue&type=style&index=0&scoped=28f2e82b&lang.css",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808452482
+          },
+          {
+            "path": "/src/data/local-store.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808452485
+          },
+          {
+            "path": "/src/data/modules.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808452493
+          },
+          {
+            "path": "/src/album/AlbumChecklistPanel.vue?vue&type=style&index=0&scoped=f9cce131&lang.css",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808452493
+          },
+          {
+            "path": "/src/domain/index.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808452493
+          },
+          {
+            "path": "/src/data/seed.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808452817
+          },
+          {
+            "path": "/src/domain/waterfall.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808452820
+          },
+          {
+            "path": "/src/domain/profile.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808452822
+          },
+          {
+            "path": "/src/domain/bundle.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808452822
+          },
+          {
+            "path": "/src/domain/chunk.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808452822
+          },
+          {
+            "path": "/src/domain/scriptcost.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808452823
+          },
+          {
+            "path": "/src/domain/layout.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808453137
+          },
+          {
+            "path": "/src/domain/cache.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808453145
+          },
+          {
+            "path": "/src/domain/paint.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808453145
+          },
+          {
+            "path": "/src/domain/font.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808453151
+          },
+          {
+            "path": "/src/domain/image.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808453151
+          },
+          {
+            "path": "/src/domain/prefetch.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808453151
+          },
+          {
+            "path": "/src/domain/thirdparty.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808453460
+          },
+          {
+            "path": "/src/domain/lazy.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808453469
+          },
+          {
+            "path": "/src/domain/dom.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808453470
+          },
+          {
+            "path": "/src/domain/report.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808453474
+          },
+          {
+            "path": "/src/domain/baseline.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808453475
+          },
+          {
+            "path": "/src/domain/tree.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808453475
+          },
+          {
+            "path": "/src/domain/compare.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808453786
+          },
+          {
+            "path": "/report",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808454336
+          },
+          {
+            "path": "/src/main.ts?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808454685
+          },
+          {
+            "path": "/@vite/client",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808454685
+          },
+          {
+            "path": "/node_modules/.vite/deps/vue.js?v=2484962d",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808454687
+          },
+          {
+            "path": "/node_modules/.vite/deps/chunk-G2AWSISE.js?v=56f46463",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808454690
+          },
+          {
+            "path": "/src/router/index.ts?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808455019
+          },
+          {
+            "path": "/src/styles/global.css",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808455019
+          },
+          {
+            "path": "/node_modules/.vite/deps/vue-router.js?v=1838c286",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808455021
+          },
+          {
+            "path": "/src/App.vue?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808455022
+          },
+          {
+            "path": "/node_modules/vite/dist/client/env.mjs",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808455022
+          },
+          {
+            "path": "/src/views/WorkbenchView.vue?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808455347
+          },
+          {
+            "path": "/src/views/Overview.vue",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808455348
+          },
+          {
+            "path": "/src/album/AlbumStatusBar.vue?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808455358
+          },
+          {
+            "path": "/@id/__x00__plugin-vue:export-helper",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808455359
+          },
+          {
+            "path": "/src/album/prefetch-coordinator.ts?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808455359
+          },
+          {
+            "path": "/src/App.vue?vue&type=style&index=0&scoped=7a7a37b1&lang.css",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808455359
+          },
+          {
+            "path": "/src/api/local-service.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808455684
+          },
+          {
+            "path": "/src/album/AlbumStatusBar.vue?vue&type=style&index=0&scoped=bcdd9482&lang.css",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808455692
+          },
+          {
+            "path": "/src/album/contract.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808455693
+          },
+          {
+            "path": "/src/views/WorkbenchView.vue?vue&type=style&index=0&scoped=28f2e82b&lang.css",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808455693
+          },
+          {
+            "path": "/src/album/AlbumChecklistPanel.vue?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808455693
+          },
+          {
+            "path": "/src/album/album-actions.ts?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808455693
+          },
+          {
+            "path": "/src/album/retest-ledger.ts?t=1796806853199",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808456003
+          },
+          {
+            "path": "/src/data/local-store.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808456016
+          },
+          {
+            "path": "/src/domain/index.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808456019
+          },
+          {
+            "path": "/src/data/modules.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808456021
+          },
+          {
+            "path": "/src/album/AlbumChecklistPanel.vue?vue&type=style&index=0&scoped=f9cce131&lang.css",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808456021
+          },
+          {
+            "path": "/src/domain/bundle.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808456349
+          },
+          {
+            "path": "/src/domain/chunk.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808456349
+          },
+          {
+            "path": "/src/domain/waterfall.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808456349
+          },
+          {
+            "path": "/src/domain/profile.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808456351
+          },
+          {
+            "path": "/src/data/seed.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808456351
+          },
+          {
+            "path": "/src/domain/scriptcost.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808456351
+          },
+          {
+            "path": "/src/domain/paint.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808456676
+          },
+          {
+            "path": "/src/domain/prefetch.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808456676
+          },
+          {
+            "path": "/src/domain/layout.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808456676
+          },
+          {
+            "path": "/src/domain/cache.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808456676
+          },
+          {
+            "path": "/src/domain/image.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808456676
+          },
+          {
+            "path": "/src/domain/font.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808456676
+          },
+          {
+            "path": "/src/domain/thirdparty.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808456997
+          },
+          {
+            "path": "/src/domain/dom.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808456997
+          },
+          {
+            "path": "/src/domain/lazy.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808456998
+          },
+          {
+            "path": "/src/domain/tree.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808456998
+          },
+          {
+            "path": "/src/domain/report.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808456998
+          },
+          {
+            "path": "/src/domain/baseline.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808456998
+          },
+          {
+            "path": "/src/domain/compare.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808457318
+          }
+        ]
+      }
+    },
+    "B": {
+      "state": {
+        "mode": "saver",
+        "phase": "skipped"
+      },
+      "expandMs": 372,
+      "rows": 3,
+      "timing": "沿线剖面展开耗时 338 ms｜剖面模块 338 ms｜网络加载｜预取报告结论：不计成功",
+      "network": {
+        "requests": [
+          {
+            "method": "GET",
+            "path": "/",
+            "type": "document",
+            "at": 1796808457484
+          },
+          {
+            "method": "GET",
+            "path": "/@vite/client",
+            "type": "script",
+            "at": 1796808457821
+          },
+          {
+            "method": "GET",
+            "path": "/src/main.ts?t=1796808123165",
+            "type": "script",
+            "at": 1796808457821
+          },
+          {
+            "method": "GET",
+            "path": "/node_modules/.vite/deps/vue.js?v=2484962d",
+            "type": "script",
+            "at": 1796808458143
+          },
+          {
+            "method": "GET",
+            "path": "/src/App.vue?t=1796808123165",
+            "type": "script",
+            "at": 1796808458143
+          },
+          {
+            "method": "GET",
+            "path": "/src/router/index.ts?t=1796808123165",
+            "type": "script",
+            "at": 1796808458143
+          },
+          {
+            "method": "GET",
+            "path": "/src/styles/global.css",
+            "type": "script",
+            "at": 1796808458143
+          },
+          {
+            "method": "GET",
+            "path": "/node_modules/vite/dist/client/env.mjs",
+            "type": "script",
+            "at": 1796808458145
+          },
+          {
+            "method": "GET",
+            "path": "/node_modules/.vite/deps/vue-router.js?v=1838c286",
+            "type": "script",
+            "at": 1796808458472
+          },
+          {
+            "method": "GET",
+            "path": "/src/views/Overview.vue",
+            "type": "script",
+            "at": 1796808458472
+          },
+          {
+            "method": "GET",
+            "path": "/src/views/WorkbenchView.vue?t=1796808123165",
+            "type": "script",
+            "at": 1796808458472
+          },
+          {
+            "method": "GET",
+            "path": "/node_modules/.vite/deps/chunk-G2AWSISE.js?v=56f46463",
+            "type": "script",
+            "at": 1796808458475
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/AlbumStatusBar.vue?t=1796808123165",
+            "type": "script",
+            "at": 1796808458475
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/prefetch-coordinator.ts?t=1796808123165",
+            "type": "script",
+            "at": 1796808458475
+          },
+          {
+            "method": "GET",
+            "path": "/src/App.vue?vue&type=style&index=0&scoped=7a7a37b1&lang.css",
+            "type": "script",
+            "at": 1796808458475
+          },
+          {
+            "method": "GET",
+            "path": "/@id/__x00__plugin-vue:export-helper",
+            "type": "script",
+            "at": 1796808458475
+          },
+          {
+            "method": "GET",
+            "path": "/src/api/local-service.ts",
+            "type": "script",
+            "at": 1796808458810
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/contract.ts",
+            "type": "script",
+            "at": 1796808458810
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/retest-ledger.ts?t=1796806853199",
+            "type": "script",
+            "at": 1796808458810
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/AlbumChecklistPanel.vue?t=1796808123165",
+            "type": "script",
+            "at": 1796808458810
+          },
+          {
+            "method": "GET",
+            "path": "/src/views/WorkbenchView.vue?vue&type=style&index=0&scoped=28f2e82b&lang.css",
+            "type": "script",
+            "at": 1796808458810
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/album-actions.ts?t=1796808123165",
+            "type": "script",
+            "at": 1796808458810
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/AlbumStatusBar.vue?vue&type=style&index=0&scoped=bcdd9482&lang.css",
+            "type": "script",
+            "at": 1796808458810
+          },
+          {
+            "method": "GET",
+            "path": "/src/data/modules.ts",
+            "type": "script",
+            "at": 1796808459128
+          },
+          {
+            "method": "GET",
+            "path": "/src/data/local-store.ts",
+            "type": "script",
+            "at": 1796808459128
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/index.ts",
+            "type": "script",
+            "at": 1796808459128
+          },
+          {
+            "method": "GET",
+            "path": "/src/album/AlbumChecklistPanel.vue?vue&type=style&index=0&scoped=f9cce131&lang.css",
+            "type": "script",
+            "at": 1796808459134
+          },
+          {
+            "method": "GET",
+            "path": "/src/data/seed.ts",
+            "type": "script",
+            "at": 1796808459460
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/profile.ts",
+            "type": "script",
+            "at": 1796808459461
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/bundle.ts",
+            "type": "script",
+            "at": 1796808459461
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/chunk.ts",
+            "type": "script",
+            "at": 1796808459463
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/waterfall.ts",
+            "type": "script",
+            "at": 1796808459463
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/scriptcost.ts",
+            "type": "script",
+            "at": 1796808459463
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/layout.ts",
+            "type": "script",
+            "at": 1796808459463
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/paint.ts",
+            "type": "script",
+            "at": 1796808459463
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/cache.ts",
+            "type": "script",
+            "at": 1796808459463
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/prefetch.ts",
+            "type": "script",
+            "at": 1796808459463
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/font.ts",
+            "type": "script",
+            "at": 1796808459463
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/image.ts",
+            "type": "script",
+            "at": 1796808459463
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/thirdparty.ts",
+            "type": "script",
+            "at": 1796808459463
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/dom.ts",
+            "type": "script",
+            "at": 1796808459463
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/lazy.ts",
+            "type": "script",
+            "at": 1796808459463
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/tree.ts",
+            "type": "script",
+            "at": 1796808459463
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/report.ts",
+            "type": "script",
+            "at": 1796808459463
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/baseline.ts",
+            "type": "script",
+            "at": 1796808459463
+          },
+          {
+            "method": "GET",
+            "path": "/src/domain/compare.ts",
+            "type": "script",
+            "at": 1796808459463
+          },
+          {
+            "method": "GET",
+            "path": "/desk.html",
+            "type": "document",
+            "at": 1796808463441
+          },
+          {
+            "method": "GET",
+            "path": "/@vite/client",
+            "type": "script",
+            "at": 1796808463768
+          },
+          {
+            "method": "GET",
+            "path": "/desk.js",
+            "type": "script",
+            "at": 1796808463768
+          },
+          {
+            "method": "GET",
+            "path": "/node_modules/vite/dist/client/env.mjs",
+            "type": "script",
+            "at": 1796808464097
+          },
+          {
+            "method": "GET",
+            "path": "/profile.js",
+            "type": "script",
+            "at": 1796808464958
+          }
+        ],
+        "responses": [
+          {
+            "path": "/",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808457808
+          },
+          {
+            "path": "/src/main.ts?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808458143
+          },
+          {
+            "path": "/@vite/client",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808458145
+          },
+          {
+            "path": "/src/router/index.ts?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808458470
+          },
+          {
+            "path": "/src/styles/global.css",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808458472
+          },
+          {
+            "path": "/node_modules/.vite/deps/vue.js?v=2484962d",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808458472
+          },
+          {
+            "path": "/src/App.vue?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808458475
+          },
+          {
+            "path": "/node_modules/vite/dist/client/env.mjs",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808458475
+          },
+          {
+            "path": "/src/views/Overview.vue",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808458810
+          },
+          {
+            "path": "/src/album/prefetch-coordinator.ts?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808458810
+          },
+          {
+            "path": "/src/views/WorkbenchView.vue?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808458810
+          },
+          {
+            "path": "/node_modules/.vite/deps/vue-router.js?v=1838c286",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808458810
+          },
+          {
+            "path": "/src/album/AlbumStatusBar.vue?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808458810
+          },
+          {
+            "path": "/node_modules/.vite/deps/chunk-G2AWSISE.js?v=56f46463",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808458810
+          },
+          {
+            "path": "/@id/__x00__plugin-vue:export-helper",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808459127
+          },
+          {
+            "path": "/src/api/local-service.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808459128
+          },
+          {
+            "path": "/src/App.vue?vue&type=style&index=0&scoped=7a7a37b1&lang.css",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808459128
+          },
+          {
+            "path": "/src/album/AlbumChecklistPanel.vue?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808459132
+          },
+          {
+            "path": "/src/album/retest-ledger.ts?t=1796806853199",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808459134
+          },
+          {
+            "path": "/src/album/contract.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808459134
+          },
+          {
+            "path": "/src/views/WorkbenchView.vue?vue&type=style&index=0&scoped=28f2e82b&lang.css",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808459449
+          },
+          {
+            "path": "/src/album/album-actions.ts?t=1796808123165",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808459450
+          },
+          {
+            "path": "/src/album/AlbumStatusBar.vue?vue&type=style&index=0&scoped=bcdd9482&lang.css",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808459451
+          },
+          {
+            "path": "/src/data/modules.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808459459
+          },
+          {
+            "path": "/src/data/local-store.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808459460
+          },
+          {
+            "path": "/src/domain/index.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808459460
+          },
+          {
+            "path": "/src/album/AlbumChecklistPanel.vue?vue&type=style&index=0&scoped=f9cce131&lang.css",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808459775
+          },
+          {
+            "path": "/src/data/seed.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808459787
+          },
+          {
+            "path": "/src/domain/profile.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808459789
+          },
+          {
+            "path": "/src/domain/waterfall.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808459789
+          },
+          {
+            "path": "/src/domain/chunk.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808459789
+          },
+          {
+            "path": "/src/domain/bundle.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808459790
+          },
+          {
+            "path": "/src/domain/scriptcost.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808460107
+          },
+          {
+            "path": "/src/domain/layout.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808460119
+          },
+          {
+            "path": "/src/domain/prefetch.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808460120
+          },
+          {
+            "path": "/src/domain/cache.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808460121
+          },
+          {
+            "path": "/src/domain/font.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808460121
+          },
+          {
+            "path": "/src/domain/paint.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808460121
+          },
+          {
+            "path": "/src/domain/image.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808460432
+          },
+          {
+            "path": "/src/domain/thirdparty.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808460447
+          },
+          {
+            "path": "/src/domain/report.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808460447
+          },
+          {
+            "path": "/src/domain/dom.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808460447
+          },
+          {
+            "path": "/src/domain/lazy.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808460447
+          },
+          {
+            "path": "/src/domain/tree.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808460447
+          },
+          {
+            "path": "/src/domain/baseline.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808460756
+          },
+          {
+            "path": "/src/domain/compare.ts",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808460770
+          },
+          {
+            "path": "/desk.html",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808463764
+          },
+          {
+            "path": "/@vite/client",
+            "status": 304,
+            "fromSW": false,
+            "at": 1796808464097
+          },
+          {
+            "path": "/desk.js",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808464097
+          },
+          {
+            "path": "/node_modules/vite/dist/client/env.mjs",
+            "status": 304,
+            "fromSW": false,
+            "at": 1796808464419
+          },
+          {
+            "path": "/profile.js",
+            "status": 200,
+            "fromSW": false,
+            "at": 1796808465295
+          }
+        ]
+      }
+    }
+  },
+  "summary": {
+    "total": 29,
+    "passed": 29,
+    "failed": 0,
+    "failures": []
+  }
+}

@@ -38,6 +38,17 @@ cd frontend
 npm run build
 ```
 
+## 路线图册沿线剖面预取（专项优化）
+
+工作台在空闲时按预加载项策略提前准备既有图册入口（`/desk.html` → `/desk.js` → 点击后才加载的
+`/profile.js`），通过 Service Worker + Cache Storage 保证整页跳转到图册后剖面展开命中缓存；
+`/prefetch`（预加载项）模块内新增「图册沿线剖面 · 复测清单」，逐项记录与图册面板实际传输一致的
+路径、耗时、字节与缓存复核结果，并在 `/report` 写入可核对的复测报告。支持「省流模式」
+（进图册前零图册传输）、预取与工作台路由并发不阻塞、迟到预取不得冒充成功或回退已选页面。
+
+完整说明、浏览器核对钩子（`window.__ALBUM_PREFETCH__` / Cache Storage / localStorage 键）
+与 320ms 延迟复测步骤见 [`frontend/ALBUM_PREFETCH.md`](./frontend/ALBUM_PREFETCH.md)。
+
 ## 业务模块
 
 | 模块 | 目录 | 业务对象 | 主要字段 |

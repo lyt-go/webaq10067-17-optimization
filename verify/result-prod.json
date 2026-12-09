@@ -1,0 +1,251 @@
+{
+  "checks": [
+    {
+      "name": "prod: 另一工作台入口即时可用",
+      "pass": true,
+      "detail": {
+        "entryMs": 110,
+        "url": "/profile"
+      }
+    },
+    {
+      "name": "prod: 依赖图发现的三资源预取成功且入缓存",
+      "pass": true,
+      "detail": {
+        "runId": "album-run-1796808535895-hgnpfj",
+        "resources": [
+          {
+            "path": "/desk.html",
+            "ms": 329,
+            "bytes": 300,
+            "cached": true
+          },
+          {
+            "path": "/assets/desk-wpxW6Yxu.js",
+            "ms": 329,
+            "bytes": 300,
+            "cached": true
+          },
+          {
+            "path": "/assets/profile-Ozp2hvNy.js",
+            "ms": 329,
+            "bytes": 579,
+            "cached": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "prod: 路径形态为 desk.html + 哈希 desk/profile 产物",
+      "pass": true,
+      "detail": {
+        "paths": [
+          "/desk.html",
+          "/assets/desk-wpxW6Yxu.js",
+          "/assets/profile-Ozp2hvNy.js"
+        ]
+      }
+    },
+    {
+      "name": "prod: 迟到预取不导致页面回退",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:5174/profile"
+      }
+    },
+    {
+      "name": "prod: 网络观察到 /desk.html 与两个哈希产物的真实传输",
+      "pass": true,
+      "detail": {
+        "prefetchReqs": [
+          "/desk.html",
+          "/assets/desk-wpxW6Yxu.js",
+          "/desk.html",
+          "/assets/desk-wpxW6Yxu.js",
+          "/assets/profile-Ozp2hvNy.js"
+        ]
+      }
+    },
+    {
+      "name": "prod: 图册剖面渲染正确且点击耗时 < 150ms（缓存复用）",
+      "pass": true,
+      "detail": {
+        "expand": 51,
+        "rows": [
+          "北坡：116 至 238 米",
+          "山脊：238 至 351 米",
+          "东谷：351 至 127 米"
+        ]
+      }
+    },
+    {
+      "name": "prod: Cache Storage 保有与清单一致的哈希路径",
+      "pass": true,
+      "detail": {
+        "cachePaths": [
+          "/desk.html",
+          "/assets/desk-wpxW6Yxu.js",
+          "/assets/profile-Ozp2hvNy.js"
+        ]
+      }
+    },
+    {
+      "name": "prod: 哈希剖面产物点击时零传输/极快",
+      "pass": true,
+      "detail": {
+        "profTiming": [
+          {
+            "duration": 5,
+            "transferSize": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "prod: 图册计时行报告缓存命中且可计成功",
+      "pass": true,
+      "detail": {
+        "timingLine": "沿线剖面展开耗时 5 ms｜剖面模块 5 ms｜缓存命中（零传输）｜预取报告结论：可计成功"
+      }
+    },
+    {
+      "name": "prod: 复测清单与构建产物路径一一对应且全部通过",
+      "pass": true,
+      "detail": {
+        "checklist": [
+          {
+            "path": "/desk.html",
+            "verdict": "pass"
+          },
+          {
+            "path": "/assets/desk-wpxW6Yxu.js",
+            "verdict": "pass"
+          },
+          {
+            "path": "/assets/profile-Ozp2hvNy.js",
+            "verdict": "pass"
+          }
+        ]
+      }
+    },
+    {
+      "name": "prod: 清单消费核对判定预取可计成功",
+      "pass": true,
+      "detail": {
+        "consumption": " 报告预取能否算作成功：可以（预取真实成功且本次命中缓存）"
+      }
+    },
+    {
+      "name": "prod: 性能报告含成功结论",
+      "pass": true,
+      "detail": {}
+    }
+  ],
+  "run": {
+    "runId": "album-run-1796808535895-hgnpfj",
+    "trigger": "idle",
+    "phase": "settled",
+    "mode": "normal",
+    "modeSource": "default",
+    "startedAt": 1796808535895,
+    "settledAt": 1796808536258,
+    "verdict": "success",
+    "message": "图册资源已在工作台空闲时预取并写入缓存（3/3 复核命中）",
+    "resources": [
+      {
+        "key": "album-page",
+        "path": "/desk.html",
+        "url": "http://127.0.0.1:5174/desk.html",
+        "label": "图册页面文档",
+        "role": "album-page",
+        "strategy": "prefetch",
+        "trigger": "idle",
+        "state": "done",
+        "startedAt": 1796808535920,
+        "endedAt": 1796808536257,
+        "durationMs": 329,
+        "resourceTimingMs": 325,
+        "transferSize": 300,
+        "encodedBodySize": 1213,
+        "decodedBodySize": 2885,
+        "httpStatus": 200,
+        "cached": true,
+        "cacheName": "perf-desk-album-v1",
+        "cacheCheckedAt": 1796808536257,
+        "zeroTransfer": false,
+        "attempts": 1,
+        "error": null
+      },
+      {
+        "key": "entry-script",
+        "path": "/assets/desk-wpxW6Yxu.js",
+        "url": "http://127.0.0.1:5174/assets/desk-wpxW6Yxu.js",
+        "label": "图册入口脚本",
+        "role": "entry-script",
+        "strategy": "prefetch",
+        "trigger": "idle",
+        "state": "done",
+        "startedAt": 1796808535921,
+        "endedAt": 1796808536258,
+        "durationMs": 329,
+        "resourceTimingMs": 325,
+        "transferSize": 300,
+        "encodedBodySize": 3190,
+        "decodedBodySize": 6558,
+        "httpStatus": 200,
+        "cached": true,
+        "cacheName": "perf-desk-album-v1",
+        "cacheCheckedAt": 1796808536258,
+        "zeroTransfer": false,
+        "attempts": 1,
+        "error": null
+      },
+      {
+        "key": "profile-script",
+        "path": "/assets/profile-Ozp2hvNy.js",
+        "url": "http://127.0.0.1:5174/assets/profile-Ozp2hvNy.js",
+        "label": "沿线剖面脚本",
+        "role": "profile-script",
+        "strategy": "prefetch",
+        "trigger": "idle",
+        "state": "done",
+        "startedAt": 1796808535921,
+        "endedAt": 1796808536257,
+        "durationMs": 329,
+        "resourceTimingMs": 325,
+        "transferSize": 579,
+        "encodedBodySize": 279,
+        "decodedBodySize": 279,
+        "httpStatus": 200,
+        "cached": true,
+        "cacheName": "perf-desk-album-v1",
+        "cacheCheckedAt": 1796808536257,
+        "zeroTransfer": false,
+        "attempts": 1,
+        "error": null
+      }
+    ],
+    "visits": [],
+    "consumption": null
+  },
+  "checklist": [
+    {
+      "path": "/desk.html",
+      "verdict": "pass"
+    },
+    {
+      "path": "/assets/desk-wpxW6Yxu.js",
+      "verdict": "pass"
+    },
+    {
+      "path": "/assets/profile-Ozp2hvNy.js",
+      "verdict": "pass"
+    }
+  ],
+  "cachePaths": [
+    "/desk.html",
+    "/assets/desk-wpxW6Yxu.js",
+    "/assets/profile-Ozp2hvNy.js"
+  ],
+  "expand": 51
+}

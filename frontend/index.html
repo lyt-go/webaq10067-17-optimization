@@ -4,8 +4,43 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>性能剖析分析台</title>
+    <style>
+      /* 既有图册跳转入口：保留在 #app 之外，Vue 路由切换时始终可见、可整页跳转。 */
+      .legacy-album-nav {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 8px 20px;
+        background: #173c32;
+        border-bottom: 1px solid rgb(213 228 219 / 18%);
+      }
+      .legacy-album-nav .legacy-brand {
+        color: #d5e4db;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+      }
+      .legacy-album-nav a.legacy-album-link {
+        margin-left: auto;
+        color: #f3e9c8;
+        text-decoration: none;
+        font-size: 13px;
+        font-weight: 700;
+        padding: 6px 14px;
+        border: 1px solid rgb(243 233 200 / 45%);
+        border-radius: 999px;
+      }
+      .legacy-album-nav a.legacy-album-link:hover {
+        background: #254d40;
+        color: #fff;
+      }
+    </style>
   </head>
-  <body><nav><a href="/desk.html">查阅路线图册</a></nav>
+  <body>
+    <nav class="legacy-album-nav" data-testid="legacy-album-nav">
+      <span class="legacy-brand">性能剖析分析台</span>
+      <a href="/desk.html" class="legacy-album-link" data-testid="album-entry" title="查阅路线图册（沿线剖面）">查阅路线图册</a>
+    </nav>
     <div id="app"></div>
     <script type="module" src="/src/main.ts"></script>
   </body>
